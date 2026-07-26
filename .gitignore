@@ -1,0 +1,15 @@
+# ROS 2 Build Folders
+build/
+install/
+log/
+
+# VS Code & Database Caches (Blocks browse.vc.db)
+.vscode/
+*.db
+
+# Python & System Files
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.DS_Store
